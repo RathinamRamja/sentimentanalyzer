@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Sentiment Analyzer</title>
+</head>
+<body>
+  <h1>🤖 AI Sentiment Analyzer</h1>
+  <p>Enter text below to analyze its sentiment:</p>
+
+  <form id="sentimentForm" method="POST" action="/analyze/">
+      {% csrf_token %}
+      <textarea name="text_input" id="textInput" placeholder="Enter your text here..." rows="5" cols="40"></textarea>
+      <br>
+      <button type="submit" id="analyzeBtn">Analyze Sentiment</button>
+  </form>
+
+</body>
+</html>
